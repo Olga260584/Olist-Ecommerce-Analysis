@@ -131,6 +131,7 @@ An independent-samples t-test was conducted to evaluate the difference in averag
 ## Project Files
 
 - [Python Data Analysis Notebook](notebooks/Olist_Ecommerce_Analysis.ipynb)
+- [Interactive Tableau Dashboard](https://public.tableau.com/app/profile/olga.borieish/viz/OlistE-CommerceAnalytics_17973621930640/Dashboard1)
 
 ## Project Status
 
@@ -140,8 +141,8 @@ An independent-samples t-test was conducted to evaluate the difference in averag
 - [x] Customer cohort analysis
 - [x] Statistical hypothesis testing
 - [x] Business conclusions and recommendations
-- [ ] SQL analysis in Google BigQuery
-- [ ] Interactive Tableau dashboard
+- [x] SQL analysis in DuckDB
+- [x] Interactive Tableau dashboard
 
 ## Author
 
